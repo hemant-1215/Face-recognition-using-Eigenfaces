@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+venv/
+*.pyc
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+reservation.db
+
+# Certificates & Keys (CRITICAL TO EXCLUDE)
+*.pem
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env*
+
+# IDE / OS Files
+.vscode/
+.idea/
+.DS_Store
